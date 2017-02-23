@@ -1,0 +1,6 @@
+- Install IntelliJ
+- Clone this project
+- Add necessary libraries 
+  - In intelliJ, Go to File --> Project Structure
+  - Under libraries (left), click the + icon (top center), choose "from Maven"
+  - Add the following libraries:
