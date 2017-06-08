@@ -14,8 +14,18 @@ Assume Homebrew and Java are installed
    
     Add from Maven com.github.jbytecode:RCaller:3.0
    
-On Mac, the below code must be implemented before using `RCode.create()` methods within functions
+In order for both Mac and Windows to run RCaller properly, all functions must start with the code below before using `RCode.create()` methods within functions
 
+`RCaller rCaller;`
+        
+`if(Globals.isWindows() == false) {`
+            
 `RCallerOptions options = RCallerOptions.create("/usr/local/Cellar/r/3.4.0_1/bin/Rscript", Globals.R_current, FailurePolicy.RETRY_5, Long.MAX_VALUE, 100, RProcessStartUpOptions.create());`
-
-`RCaller rCaller = RCaller.create(options);`
+            
+`rCaller = RCaller.create(options);`
+        
+`}else {`
+            
+`rCaller  = RCaller.create();`
+        
+`}`
