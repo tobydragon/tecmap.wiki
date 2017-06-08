@@ -14,7 +14,7 @@ Assume Homebrew and Java are installed
    
     Add from Maven com.github.jbytecode:RCaller:3.0
    
-In order for both Mac and Windows to run RCaller properly, all functions must start with the code below before using `RCode.create()` methods within functions
+In order for both Mac and Windows to run RCaller properly, all functions must start with the code below before using `RCode.create()` methods within functions (until a dependency is created).
 
 `RCaller rCaller;`
         
