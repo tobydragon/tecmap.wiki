@@ -1,5 +1,6 @@
 Assume Homebrew and Java are installed
 
+# Set up
 **Install R from command line**
 
     brew tap homebrew/science
@@ -13,7 +14,8 @@ Assume Homebrew and Java are installed
     Project Structure -> Libraries
    
     Add from Maven com.github.jbytecode:RCaller:3.0
-   
+ 
+# Using  
 In order for both Mac and Windows to run RCaller properly, all functions must start with the code below before using `RCode.create()` methods within functions (until a dependency is created).
 
 `RCaller rCaller;`
