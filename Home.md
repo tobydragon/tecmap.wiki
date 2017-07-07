@@ -2,7 +2,7 @@ Welcome to the ConceptKnowledgeCalculator wiki. Our current narratives and scena
 
 [CKC Narratives and Scenarios in Google Docs](https://docs.google.com/document/d/1cMpvp4maFcb_AbOyOSDtc_EyfdBrEh9UX5Ea9D2joeo/edit?usp=sharing)
 
-[CKC Suggestion Althorithm]
+[CKC Suggestion Algorithm]
 (https://docs.google.com/document/d/1yZHmcBZjhQxtB1IdVQIr5HdurxTDBVupg1WBnGnpwD4/edit?usp=sharing)
 
 [Research Studies]
