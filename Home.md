@@ -1,3 +1,10 @@
 Welcome to the ConceptKnowledgeCalculator wiki. Our current narratives and scenarios outlining our near-future plans:
 
 [CKC Narratives and Scenarios in Google Docs](https://docs.google.com/document/d/1cMpvp4maFcb_AbOyOSDtc_EyfdBrEh9UX5Ea9D2joeo/edit?usp=sharing)
+
+[CKC Suggestion Althorithm]
+(https://docs.google.com/document/d/1yZHmcBZjhQxtB1IdVQIr5HdurxTDBVupg1WBnGnpwD4/edit?usp=sharing)
+
+[Research Studies]
+(https://docs.google.com/document/d/1XM4BXEKLQIDUytIDYhS_5Yl3REYEI3kfts59MS_w1HU/edit?usp=sharing)
+
