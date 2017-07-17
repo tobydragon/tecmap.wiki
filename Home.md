@@ -6,3 +6,4 @@ Welcome to the ConceptKnowledgeCalculator wiki. Our current narratives and scena
 
 [CKC Research Studies    in Google Docs](https://docs.google.com/document/d/1XM4BXEKLQIDUytIDYhS_5Yl3REYEI3kfts59MS_w1HU/edit?usp=sharing)
 
+[CKC Mode Graph](https://drive.google.com/file/d/0BwltBIADZfOrRVlwMS1tVkZtSjQ/view?usp=sharing)
