@@ -1,6 +1,6 @@
 Assume Homebrew and Java are installed
 
-# Set up
+# Setup
 **Install R from command line**
 
     brew tap homebrew/science
@@ -8,6 +8,16 @@ Assume Homebrew and Java are installed
     brew install Caskroom/cask/xquartz
 
     brew install r
+
+**Add packages to R**
+
+    R application > Packages & Data > Package Installer
+
+    Search for and select 'sem'
+
+    Check the box "Install Dependencies"
+
+    Select "Install Selected"
 
 **In Java, add RCaller to libraries**
    
