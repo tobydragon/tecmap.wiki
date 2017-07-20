@@ -1,17 +1,11 @@
 RCaller is a library that can be imported from Maven. This allows for RScripts and RCode to be run inside Java. The RCaller object must be initiated differently depending on what machine is running. The code below can be used in a function to create RCaller accordingly: 
 
 `RCaller rCaller;
-
 if(Globals.isWindows() == false) {
-
 RCallerOptions options = RCallerOptions.create("/usr/local/Cellar/r/3.4.0_1/bin/Rscript", Globals.R_current, FailurePolicy.RETRY_5, Long.MAX_VALUE, 100, RProcessStartUpOptions.create());
-
 rCaller = RCaller.create(options);
-
 }else {
-
 rCaller = RCaller.create();
-
 }`
 
 An RCode object must be created as well and is used to store all the code that is written in R.
