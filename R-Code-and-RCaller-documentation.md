@@ -17,6 +17,7 @@ An RCode object must be created as well and is used to store all the code that i
 RCode methods allow to add RCode or send Java variables into R.
 
 `code.addRCode()` to add RCode
+
 `code.addInt()` to add an existing Java variable to R. replacing "Int" with a "double" will allow to add a double, etc.
 
 All R Code is written as a string within.
@@ -28,5 +29,6 @@ When returning a value(s) back to Java, the following code is needed:
         double[] result = rCaller.getParser().getAsDoubleArray("returnVariable");`
 
 code = name of RCode variable
+
 "returnVaribale" = name of variable in R to be returned to Java.
 getAsDoubleArray() will need to be adjusted to whatever type needs to be returned, however, primitive variables cannot be returned so if you want a single value returned, it will be received as the first index of an array.
