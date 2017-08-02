@@ -11,15 +11,18 @@ Assume Homebrew and Java are installed
 
 **Add packages to R**
 
-The sem package is a package that allows for structural equation models which is used commonly for graphing variables that are linked together.
+The sem package is a package that allows for structural equation models which is used commonly for setting up for graphing variables that are linked together. This allows for methods such as specifyModel() to work.
+The semPlot package can create graphs from structural equation models. Methods used from this package include semPaths() and PathDiagram()
 
     R application > Packages & Data > Package Installer
 
-    Search for and select 'sem'
+    Search for and select 'sem' and 'semPlot'
 
     Check the box "Install Dependencies"
 
     Select "Install Selected"
+
+    
 
 **In Java, add RCaller to libraries**
    
