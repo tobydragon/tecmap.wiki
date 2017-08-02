@@ -11,6 +11,8 @@ Assume Homebrew and Java are installed
 
 **Add packages to R**
 
+The sem package is a package that allows for structural equation models which is used commonly for graphing variables that are linked together.
+
     R application > Packages & Data > Package Installer
 
     Search for and select 'sem'
