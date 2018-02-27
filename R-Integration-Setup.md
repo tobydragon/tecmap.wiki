@@ -1,26 +1,28 @@
-Assume Homebrew and Java are installed
+# Updated short and sweet, on a mac with homebrew
+- Install R, open and install packages:
+  - `brew install r`
+  - `r`
+  - `install.packages("sem")`
+  - `install.packages("semPlot")`
+- Add library RCaller to IntelliJ:
+  - Project Structure -> Libraries -> add from Maven:
+  - `com.github.jbytecode:RCaller:3.0`
 
-# Setup
-**Install R from command line**
-
-    brew tap homebrew/science
-
-    brew install Caskroom/cask/xquartz
-
-    brew install r
+# Old Long version with details
+- on a mac using homewbrew (supposedly don't need first two anymore):
+    - `brew tap homebrew/science`
+    - `brew install Caskroom/cask/xquartz`
+    - `brew install r`
 
 **Add packages to R**
-
 The sem package is a package that allows for structural equation models which is used commonly for setting up for graphing variables that are linked together. This allows for methods such as specifyModel() to work.
 The semPlot package can create graphs from structural equation models. Methods used from this package include semPaths() and PathDiagram()
-
-    R application > Packages & Data > Package Installer
-
-    Search for and select 'sem' and 'semPlot'
-
-    Check the box "Install Dependencies"
-
-    Select "Install Selected"
+  
+  - Through GUI:
+    - R application > Packages & Data > Package Installer
+    - Search for and select 'sem' and 'semPlot'
+    - Check the box "Install Dependencies"
+    - Select "Install Selected"
 
     
 
