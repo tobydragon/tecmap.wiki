@@ -4,6 +4,9 @@
   - `r`
   - `install.packages("sem")`
   - `install.packages("semPlot")`
+  - `install.packages("stringr")`
+  - `install.packages("readr")`
+  - `q()`
 - Add library RCaller to IntelliJ:
   - Project Structure -> Libraries -> add from Maven:
   - `com.github.jbytecode:RCaller:3.0`
