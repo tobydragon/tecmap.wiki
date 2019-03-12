@@ -7,9 +7,6 @@
   - `install.packages("stringr")`
   - `install.packages("readr")`
   - `q()`
-- Add library RCaller to IntelliJ:
-  - Project Structure -> Libraries -> add from Maven:
-  - `com.github.jbytecode:RCaller:3.0`
 
 # Old Long version with details
 - on a mac using homewbrew (supposedly don't need first two anymore):
